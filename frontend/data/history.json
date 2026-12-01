@@ -3298,5 +3298,11 @@
     "posterior": 0.41536776897407574,
     "risk_label": "Estresse intermediario",
     "sp500": 7182.78
+  },
+  {
+    "run_date": "2026-12-01",
+    "posterior": 0.4130315742931527,
+    "risk_label": "Estresse intermediario",
+    "sp500": 7344.73
   }
 ]
