@@ -116,7 +116,7 @@
       "signal_id": "rrp",
       "signal_name": "Reverse Repo Facility comprimido",
       "block": "Liquidez doméstica",
-      "raw_value": 715200.0,
+      "raw_value": 697400.0,
       "status": "CONTRARIO",
       "weight": 0.4,
       "weight_effective": 0.388,
@@ -161,7 +161,7 @@
       "confidence_factor": 0.88,
       "confidence_source": "proxy",
       "is_stale": false,
-      "as_of_date": "2026-12-04",
+      "as_of_date": "2026-12-07",
       "expected_frequency_days": 1,
       "tail_signal": false,
       "p_e_h": 0.72,
@@ -173,7 +173,7 @@
       "signal_id": "repo",
       "signal_name": "Repo stress / spikes",
       "block": "Funding stress",
-      "raw_value": 0.304,
+      "raw_value": 0.282,
       "status": "NEUTRO",
       "weight": 0.95,
       "weight_effective": 0.836,
@@ -192,7 +192,7 @@
       "signal_id": "vol_yields",
       "signal_name": "Volatilidade de yields (proxy pública do MOVE)",
       "block": "Mercado de juros",
-      "raw_value": 9.717381334495423,
+      "raw_value": 9.077444574328174,
       "status": "NEUTRO",
       "weight": 0.4,
       "weight_effective": 0.352,
@@ -211,7 +211,7 @@
       "signal_id": "bloco_externo",
       "signal_name": "Bloco externo: Custody + TIC + stress em dólar",
       "block": "Externo",
-      "raw_value": 0.35476919999999995,
+      "raw_value": 0.3510192,
       "status": "NEUTRO",
       "weight": 0.7,
       "weight_effective": 0.644,
@@ -230,14 +230,14 @@
       "signal_id": "private_credit",
       "signal_name": "Private credit stress",
       "block": "Crédito privado / NBFI",
-      "raw_value": 0.2945,
+      "raw_value": 0.2885,
       "status": "ATIVO",
       "weight": 0.5,
       "weight_effective": 0.44,
       "confidence_factor": 0.88,
       "confidence_source": "proxy",
       "is_stale": false,
-      "as_of_date": "2026-12-04",
+      "as_of_date": "2026-12-07",
       "expected_frequency_days": 7,
       "tail_signal": false,
       "p_e_h": 0.74,
@@ -325,29 +325,29 @@
   "external_block": {
     "custody_12w_pct": 8.984700028867865,
     "tic_3m_usd_bn": -99.0846,
-    "usd_stress_score": 0.522,
-    "composite_score": 0.35476919999999995,
+    "usd_stress_score": 0.5095,
+    "composite_score": 0.3510192,
     "status": "NEUTRO"
   },
   "raw_data": {
     "curva_spread": 0.64,
     "sahm_gap": 0.10000000000000053,
     "reservas_pct_min": 0.968474,
-    "rrp_usd_bn": 715200.0,
+    "rrp_usd_bn": 697400.0,
     "sofr_iorb_bp": 1.000000000000023,
     "fra_ois_bp": 28.4,
-    "repo_stress_score": 0.304,
-    "vol_yields_20d_bp": 9.717381334495423,
+    "repo_stress_score": 0.282,
+    "vol_yields_20d_bp": 9.077444574328174,
     "custody_12w_pct": 8.984700028867865,
     "tic_3m_usd_bn": -99.0846,
-    "usd_stress_score": 0.522,
+    "usd_stress_score": 0.5095,
     "nfci": -0.407,
-    "private_credit_stress_score": 0.2945,
+    "private_credit_stress_score": 0.2885,
     "effr_iorb_bp": -1.000000000000023,
     "stlfsi4_stress": 0.4785631492515793,
     "discount_window_bn": 0.004,
-    "sp500": 7405.98,
-    "bloco_externo_score": 0.35476919999999995
+    "sp500": 7222.54,
+    "bloco_externo_score": 0.3510192
   },
   "source_status": {
     "custody": "direct",
@@ -371,7 +371,7 @@
       "quality_flag": "ok"
     },
     "repo_stress_score": {
-      "value": 0.304,
+      "value": 0.282,
       "as_of_date": "2026-12-08",
       "source": "nyfed_markets",
       "method": "calculated_composite",
@@ -379,32 +379,32 @@
     },
     "fra_ois_bp": {
       "value": 28.4,
-      "as_of_date": "2026-12-04",
+      "as_of_date": "2026-12-07",
       "source": "fred",
       "method": "calculated_proxy_cp_minus_sofr",
       "quality_flag": "ok"
     },
     "rrp_usd_bn": {
-      "value": 715200.0,
+      "value": 697400.0,
       "as_of_date": "2026-12-08",
       "source": "nyfed_markets",
       "method": "api_direct_5d_avg",
       "quality_flag": "ok"
     },
     "usd_stress_score": {
-      "value": 0.522,
+      "value": 0.5095,
       "as_of_date": "2026-12-04",
       "source": "fred",
       "method": "calculated_composite",
       "quality_flag": "ok"
     },
     "private_credit_stress_score": {
-      "value": 0.2945,
-      "as_of_date": "2026-12-04",
+      "value": 0.2885,
+      "as_of_date": "2026-12-07",
       "source": "market_proxy",
       "method": "calculated_composite_hy_funding_redemption_overlay",
       "quality_flag": "ok"
     }
   },
-  "sp500": 7405.98
+  "sp500": 7222.54
 }
