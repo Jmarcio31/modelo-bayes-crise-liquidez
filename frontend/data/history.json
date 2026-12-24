@@ -3388,5 +3388,11 @@
     "posterior": 0.31504225561154486,
     "risk_label": "Estresse contido",
     "sp500": 7318.07
+  },
+  {
+    "run_date": "2026-12-24",
+    "posterior": 0.2268061165896354,
+    "risk_label": "Estresse contido",
+    "sp500": 7378.44
   }
 ]
