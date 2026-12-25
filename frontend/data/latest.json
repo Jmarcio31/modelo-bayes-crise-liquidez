@@ -1,7 +1,7 @@
 {
   "run_id": 1,
-  "run_date": "2026-12-24",
-  "prior": 0.15199082150479898,
+  "run_date": "2026-12-25",
+  "prior": 0.15201208969229119,
   "prior_base": 0.12,
   "prior_min": 0.08,
   "prior_max": 0.22,
@@ -12,8 +12,8 @@
       "raw_key": "curva_spread",
       "kind": "gte",
       "threshold": 0.1,
-      "value": 0.57,
-      "add": 0.024775,
+      "value": 0.58,
+      "add": 0.024796,
       "add_max": 0.025,
       "smooth_k": 10.0,
       "mode": "smooth"
@@ -52,14 +52,14 @@
       "mode": "smooth"
     }
   ],
-  "posterior": 0.2268061165896354,
+  "posterior": 0.2268350533811879,
   "risk_label": "Estresse contido",
   "signals": [
     {
       "signal_id": "curva",
       "signal_name": "Desinversão da curva após inversão profunda",
       "block": "Macro",
-      "raw_value": 0.57,
+      "raw_value": 0.58,
       "status": "ATIVO",
       "weight": 0.55,
       "weight_effective": 0.55,
@@ -123,7 +123,7 @@
       "confidence_factor": 0.97,
       "confidence_source": "feed",
       "is_stale": false,
-      "as_of_date": "2026-12-24",
+      "as_of_date": "2026-12-25",
       "expected_frequency_days": 1,
       "tail_signal": false,
       "p_e_h": 0.68,
@@ -180,7 +180,7 @@
       "confidence_factor": 0.88,
       "confidence_source": "proxy",
       "is_stale": false,
-      "as_of_date": "2026-12-24",
+      "as_of_date": "2026-12-25",
       "expected_frequency_days": 1,
       "tail_signal": false,
       "p_e_h": 0.88,
@@ -211,7 +211,7 @@
       "signal_id": "bloco_externo",
       "signal_name": "Bloco externo: Custody + TIC + stress em dólar",
       "block": "Externo",
-      "raw_value": 0.7007734,
+      "raw_value": 0.7011734000000001,
       "status": "ATIVO",
       "weight": 0.7,
       "weight_effective": 0.644,
@@ -324,13 +324,13 @@
   ],
   "external_block": {
     "custody_12w_pct": -13.039615836509455,
-    "tic_3m_usd_bn": -90.4617,
+    "tic_3m_usd_bn": -90.6617,
     "usd_stress_score": 0.3995,
-    "composite_score": 0.7007734,
+    "composite_score": 0.7011734000000001,
     "status": "ATIVO"
   },
   "raw_data": {
-    "curva_spread": 0.57,
+    "curva_spread": 0.58,
     "sahm_gap": 0.10000000000000053,
     "reservas_pct_min": 0.998571,
     "rrp_usd_bn": 658200.0,
@@ -339,7 +339,7 @@
     "repo_stress_score": 0.31,
     "vol_yields_20d_bp": 7.255859700958939,
     "custody_12w_pct": -13.039615836509455,
-    "tic_3m_usd_bn": -90.4617,
+    "tic_3m_usd_bn": -90.6617,
     "usd_stress_score": 0.3995,
     "nfci": -0.438,
     "private_credit_stress_score": 0.2742,
@@ -347,7 +347,7 @@
     "stlfsi4_stress": 0.46468888104323947,
     "discount_window_bn": 0.00425,
     "sp500": 7378.44,
-    "bloco_externo_score": 0.7007734
+    "bloco_externo_score": 0.7011734000000001
   },
   "source_status": {
     "custody": "direct",
@@ -364,7 +364,7 @@
   },
   "data_feed_meta": {
     "tic_3m_usd_bn": {
-      "value": -90.4617,
+      "value": -90.6617,
       "as_of_date": "2026-12-18",
       "source": "public_proxy",
       "method": "calculated_proxy_dxy_plus_curve",
@@ -372,7 +372,7 @@
     },
     "repo_stress_score": {
       "value": 0.31,
-      "as_of_date": "2026-12-24",
+      "as_of_date": "2026-12-25",
       "source": "nyfed_markets",
       "method": "calculated_composite",
       "quality_flag": "ok"
@@ -386,7 +386,7 @@
     },
     "rrp_usd_bn": {
       "value": 658200.0,
-      "as_of_date": "2026-12-24",
+      "as_of_date": "2026-12-25",
       "source": "nyfed_markets",
       "method": "api_direct_5d_avg",
       "quality_flag": "ok"
