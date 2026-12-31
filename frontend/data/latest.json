@@ -1,6 +1,6 @@
 {
   "run_id": 1,
-  "run_date": "2026-12-30",
+  "run_date": "2026-12-31",
   "prior": 0.14936256228633601,
   "prior_base": 0.12,
   "prior_min": 0.08,
@@ -52,7 +52,7 @@
       "mode": "smooth"
     }
   ],
-  "posterior": 0.22322468616224836,
+  "posterior": 0.3106272704429341,
   "risk_label": "Estresse contido",
   "signals": [
     {
@@ -116,26 +116,26 @@
       "signal_id": "rrp",
       "signal_name": "Reverse Repo Facility comprimido",
       "block": "Liquidez doméstica",
-      "raw_value": 888000.0,
-      "status": "CONTRARIO",
+      "raw_value": 5.0602,
+      "status": "ATIVO",
       "weight": 0.4,
       "weight_effective": 0.388,
       "confidence_factor": 0.97,
       "confidence_source": "feed",
       "is_stale": false,
-      "as_of_date": "2026-12-30",
+      "as_of_date": "2026-12-31",
       "expected_frequency_days": 1,
       "tail_signal": false,
       "p_e_h": 0.68,
       "p_e_not_h": 0.4,
-      "lr_used": 0.5333333333333333,
-      "log_contrib": -0.2439001598558812
+      "lr_used": 1.7,
+      "log_contrib": 0.2058837614121221
     },
     {
       "signal_id": "sofr_iorb",
       "signal_name": "Spread SOFR - IORB",
       "block": "Funding stress",
-      "raw_value": 5.999999999999961,
+      "raw_value": 4.999999999999982,
       "status": "NEUTRO",
       "weight": 0.65,
       "weight_effective": 0.65,
@@ -161,7 +161,7 @@
       "confidence_factor": 0.88,
       "confidence_source": "proxy",
       "is_stale": false,
-      "as_of_date": "2026-12-29",
+      "as_of_date": "2026-12-30",
       "expected_frequency_days": 1,
       "tail_signal": false,
       "p_e_h": 0.72,
@@ -180,7 +180,7 @@
       "confidence_factor": 0.88,
       "confidence_source": "proxy",
       "is_stale": false,
-      "as_of_date": "2026-12-30",
+      "as_of_date": "2026-12-31",
       "expected_frequency_days": 1,
       "tail_signal": false,
       "p_e_h": 0.88,
@@ -237,7 +237,7 @@
       "confidence_factor": 0.88,
       "confidence_source": "proxy",
       "is_stale": false,
-      "as_of_date": "2026-12-29",
+      "as_of_date": "2026-12-30",
       "expected_frequency_days": 7,
       "tail_signal": false,
       "p_e_h": 0.74,
@@ -333,8 +333,8 @@
     "curva_spread": 0.6,
     "sahm_gap": 0.10000000000000053,
     "reservas_pct_min": 0.9834576666666667,
-    "rrp_usd_bn": 888000.0,
-    "sofr_iorb_bp": 5.999999999999961,
+    "rrp_usd_bn": 5.0602,
+    "sofr_iorb_bp": 4.999999999999982,
     "fra_ois_bp": 0.0,
     "repo_stress_score": 0.296,
     "vol_yields_20d_bp": 7.194442299441977,
@@ -346,7 +346,7 @@
     "effr_iorb_bp": -1.0000000000000675,
     "stlfsi4_stress": 0.39300457522439924,
     "discount_window_bn": 0.00425,
-    "sp500": 7393.4,
+    "sp500": 7331.44,
     "bloco_externo_score": 0.5068052466448958
   },
   "source_status": {
@@ -372,21 +372,21 @@
     },
     "repo_stress_score": {
       "value": 0.296,
-      "as_of_date": "2026-12-30",
+      "as_of_date": "2026-12-31",
       "source": "nyfed_markets",
       "method": "calculated_composite",
       "quality_flag": "ok"
     },
     "fra_ois_bp": {
       "value": 0.0,
-      "as_of_date": "2026-12-29",
+      "as_of_date": "2026-12-30",
       "source": "fred",
       "method": "calculated_proxy_cp_minus_sofr",
       "quality_flag": "ok"
     },
     "rrp_usd_bn": {
-      "value": 888000.0,
-      "as_of_date": "2026-12-30",
+      "value": 5.0602,
+      "as_of_date": "2026-12-31",
       "source": "nyfed_markets",
       "method": "api_direct_5d_avg",
       "quality_flag": "ok"
@@ -400,11 +400,11 @@
     },
     "private_credit_stress_score": {
       "value": 0.253,
-      "as_of_date": "2026-12-29",
+      "as_of_date": "2026-12-30",
       "source": "market_proxy",
       "method": "calculated_composite_hy_funding_redemption_overlay",
       "quality_flag": "ok"
     }
   },
-  "sp500": 7393.4
+  "sp500": 7331.44
 }
